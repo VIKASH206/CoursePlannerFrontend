@@ -1,0 +1,39 @@
+/* Navbar styling */
+.navbar {
+  background: linear-gradient(90deg, #4f46e5, #6d28d9);
+}
+.navbar .nav-link,
+.navbar .navbar-brand {
+  color: #fff !important;
+}
+.navbar .nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Hero section */
+.hero-section {
+  background: linear-gradient(135deg, #4f46e5, #6d28d9);
+  color: white;
+  border-radius: 15px;
+  max-width: 950px;
+  margin: auto;
+  padding: 3rem 2rem;
+}
+
+/* Buttons hover effect */
+.btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Card hover */
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
